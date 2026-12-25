@@ -1,0 +1,43 @@
+{
+  "questions": 32,
+  "chunks": 84,
+  "bm25": {
+    "document": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0
+    },
+    "section": {
+      "recall@1": 0.53125,
+      "recall@3": 0.8125,
+      "mrr": 0.6807291666666667
+    }
+  },
+  "tfidf_cosine": {
+    "document": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0
+    },
+    "section": {
+      "recall@1": 0.46875,
+      "recall@3": 0.71875,
+      "mrr": 0.6205729166666667
+    }
+  },
+  "extractive_answer_accuracy": 0.625,
+  "extractive_answer_misses": [
+    "Which learner had the best Qini coefficient in the uplift simulation?",
+    "How stable were feature importances near the break-even point?",
+    "What threshold decides whether to send a retention offer?",
+    "What ROC AUC did the calibrated logistic churn model reach?",
+    "How many attack types in the test set never appear in training?",
+    "Why do R2L and U2R attacks have low recall?",
+    "Why is cross-validation misleading for intrusion detection on this dataset?",
+    "How do I export flows to CSV?",
+    "Which rule detects a successful login after many failed passwords?",
+    "How do I read logs from journalctl?",
+    "Which model won on Quebec car sales?",
+    "Which detector found the most labelled incidents in the anomaly benchmark?"
+  ]
+}

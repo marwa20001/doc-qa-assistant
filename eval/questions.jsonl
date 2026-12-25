@@ -1,0 +1,32 @@
+{"q": "Which learner had the best Qini coefficient in the uplift simulation?", "doc": "decision-aware-uplift", "section": "Results", "expect": "0.00707"}
+{"q": "What is the regret of choosing a model by Qini?", "doc": "decision-aware-uplift", "section": "Results", "expect": "regret"}
+{"q": "How stable were feature importances near the break-even point?", "doc": "decision-aware-uplift", "section": "Results", "expect": "0.864"}
+{"q": "Which public e-mail campaign dataset can the uplift loader read?", "doc": "decision-aware-uplift", "section": "What is inside", "expect": "Hillstrom"}
+{"q": "How were blank TotalCharges values handled?", "doc": "churn-risk-api", "section": "Approach", "expect": "set to 0"}
+{"q": "What threshold decides whether to send a retention offer?", "doc": "churn-risk-api", "section": "Results", "expect": "0.16"}
+{"q": "What ROC AUC did the calibrated logistic churn model reach?", "doc": "churn-risk-api", "section": "Results", "expect": "0.843"}
+{"q": "What happens if the contract value is invalid in a prediction request?", "doc": "churn-risk-api", "section": "API", "expect": "422"}
+{"q": "How can I run the churn service in a container?", "doc": "churn-risk-api", "section": "Run it", "expect": "docker"}
+{"q": "How many attack types in the test set never appear in training?", "doc": "network-intrusion-detection", "section": "Data", "expect": "17"}
+{"q": "Why do R2L and U2R attacks have low recall?", "doc": "network-intrusion-detection", "section": "What the numbers say", "expect": "rare"}
+{"q": "What false positive rate did random forest have on KDDTest+?", "doc": "network-intrusion-detection", "section": "Results", "expect": "2.7%"}
+{"q": "Why is cross-validation misleading for intrusion detection on this dataset?", "doc": "network-intrusion-detection", "section": "What the numbers say", "expect": "same attack types"}
+{"q": "Which TCP state label means a SYN with no reply?", "doc": "flowscope", "section": "Features", "expect": "S0"}
+{"q": "What rule triggers a SYN flood alert?", "doc": "flowscope", "section": "Features", "expect": "100"}
+{"q": "Can the pcap reader open pcapng files?", "doc": "flowscope", "section": "Limitations", "expect": "pcapng"}
+{"q": "How do I export flows to CSV?", "doc": "flowscope", "section": "Quick start", "expect": "--csv"}
+{"q": "What prefix does a point-to-point link get?", "doc": "subnet-planner", "section": "Design decisions", "expect": "/31"}
+{"q": "How are OSPF wildcard masks generated for each subnet?", "doc": "subnet-planner", "section": "Usage", "expect": "0.0.1.255"}
+{"q": "Which address is used as the default gateway in each subnet?", "doc": "subnet-planner", "section": "Design decisions", "expect": "first usable"}
+{"q": "Why allocate the largest subnet first?", "doc": "subnet-planner", "section": "subnet-planner", "expect": "largest"}
+{"q": "Which rule detects a successful login after many failed passwords?", "doc": "auth-log-sentinel", "section": "Detection rules", "expect": "success_after_failures"}
+{"q": "Which username was attacked most often in the LogHub sample?", "doc": "auth-log-sentinel", "section": "Results on real logs", "expect": "root"}
+{"q": "Does the tool change firewall rules automatically?", "doc": "auth-log-sentinel", "section": "Usage", "expect": "never"}
+{"q": "How do I read logs from journalctl?", "doc": "auth-log-sentinel", "section": "Usage", "expect": "journalctl"}
+{"q": "What does MASE below 1 mean?", "doc": "demand-forecasting-lab", "section": "Evaluation", "expect": "seasonal naive"}
+{"q": "Which model won on Quebec car sales?", "doc": "demand-forecasting-lab", "section": "Results", "expect": "Holt-Winters"}
+{"q": "How well did the 80 percent prediction intervals cover the actual values?", "doc": "demand-forecasting-lab", "section": "Results", "expect": "65%"}
+{"q": "Which detector found the most labelled incidents in the anomaly benchmark?", "doc": "iot-anomaly-pipeline", "section": "Results", "expect": "isolation forest"}
+{"q": "How many duplicate timestamps were dropped from the machine temperature file?", "doc": "iot-anomaly-pipeline", "section": "Data", "expect": "12"}
+{"q": "Why is the isolation forest scored in one batch?", "doc": "iot-anomaly-pipeline", "section": "Engineering notes", "expect": "frozen"}
+{"q": "What is the probationary period in the anomaly evaluation?", "doc": "iot-anomaly-pipeline", "section": "Pipeline", "expect": "15%"}
